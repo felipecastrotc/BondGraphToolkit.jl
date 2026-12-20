@@ -16,7 +16,7 @@ Symbolics = "0c5d862f-8b57-4792-8d23-62f2024744c7"
 [compat]
 DelimitedFiles = "1"
 Graphviz_jll = "15"
-Latexify = "0.16"
+Latexify = "0.16, 0.17"
 ModelingToolkit = "11.45"
 ModelingToolkitStandardLibrary = "2.29"
 OrdinaryDiffEqNonlinearSolve = "1, 2"
